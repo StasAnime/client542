@@ -7844,8 +7844,8 @@ npc_begin	id=34600	name=[Lily-of-the-valley Basket]	nick=[Family Month]	nickcolo
 npc_begin	id=34601	name=[Sunflower Basket]	nick=[Family Month]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34602	name=[Flower Basket]	nick=[Family Month]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34603	name=[Floria]	nick=[Gardener]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34604	name=[Novice's Dice]	nick=[Reward: Mysterious Golden Coin (1 pc.)]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34605	name=[Adept's Dice]	nick=[Reward: Mysterious Golden Coin (10 pcs.)]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34604	name=[Novice's Dice]	nick=[Exchanges 5-10 coins]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34605	name=[Adept's Dice]	nick=[Exchanges 10-20 coins]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34606	name=[Rosania]	nick=[Abyss Warrior]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34607	name=[Light Sphere]	nick=[Oel Mahum Energy]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34608	name=[Mei]	nick=[Forest's Undercover Agent]	nickcolor=9CE8A9FF	npc_end
@@ -7865,7 +7865,7 @@ npc_begin	id=34621	name=[Nate]	nick=[Tropical Night Researcher]	nickcolor=9CE8A9
 npc_begin	id=34622	name=[Big Boss' Crate]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34623	name=[Harbel]	nick=[Dimensional Door Researcher]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34624	name=[Teleportation Cubic]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34625	name=[Expert's Dice]	nick=[Reward: Mysterious Golden Coin (25 pcs.)]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34625	name=[Expert's Dice]	nick=[Exchanges 20-30 coins]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34626	name=[Agent Delta]	nick=[Black Tracker]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34627	name=[Foresty]	nick=[Contest Forest's Supervisor]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34628	name=[Forestyn]	nick=[Contest Forest's Noble]	nickcolor=9CE8A9FF	npc_end

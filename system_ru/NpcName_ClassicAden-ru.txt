@@ -7844,8 +7844,8 @@ npc_begin	id=34600	name=[Корзинка с Ландышами]	nick=[Меся�
 npc_begin	id=34601	name=[Корзинка с Подсолнухами]	nick=[Месяц Семьи]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34602	name=[Корзинка с Цветами]	nick=[Месяц Семьи]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34603	name=[Флория]	nick=[Садовник]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34604	name=[Игральная Кость Новичка]	nick=[Награда: Таинственная Золотая Монета 1 шт.]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34605	name=[Игральная Кость Знатока]	nick=[Награда: Таинственная Золотая Монета 10 шт.]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34604	name=[Игральная Кость Новичка]	nick=[Меняет 5-10 монет]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34605	name=[Игральная Кость Знатока]	nick=[Меняет 10-20 монет]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34606	name=[Розания]	nick=[Воительница Бездны]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34607	name=[Световая Сфера]	nick=[Энергия Сфинксов]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34608	name=[Меи]	nick=[Тайный Агент Леса]	nickcolor=9CE8A9FF	npc_end
@@ -7865,7 +7865,7 @@ npc_begin	id=34621	name=[Нейт]	nick=[Исследователь Тропич
 npc_begin	id=34622	name=[Ларчик Большого Босса]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34623	name=[Харбел]	nick=[Исследователь Пространственных Врат]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34624	name=[Сфера Телепортации]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34625	name=[Игральная Кость Эксперта]	nick=[Награда: Таинственная Золотая Монета 25 шт.]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34625	name=[Игральная Кость Эксперта]	nick=[Меняет 20-30 монет]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34626	name=[Агент Дельта]	nick=[Черный Следопыт]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34627	name=[Форести]	nick=[Распорядитель Леса Состязаний]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34628	name=[Форестин]	nick=[Аристократ Леса Состязаний]	nickcolor=9CE8A9FF	npc_end

@@ -678,8 +678,7 @@ itemMultisell_begin	itemClassID=104738	multisell_id_list={1987}	multisell_name={
 itemMultisell_begin	itemClassID=104739	multisell_id_list={1988}	multisell_name={[Агатионы Духа +10]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=104740	multisell_id_list={1989}	multisell_name={[Агатионы Королей Духов]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=102756	multisell_id_list={1990}	multisell_name={[Запечатанные Краски]}	unk={114}	itemMultisell_end
-itemMultisell_begin	itemClassID=104140	multisell_id_list={1991}	multisell_name={[Таинственные Золотые Монеты]}	unk={114}	itemMultisell_end
-itemMultisell_begin	itemClassID=104140	multisell_id_list={1992}	multisell_name={[Таинственные Золотые Монеты]}	unk={10}	itemMultisell_end
+itemMultisell_begin	itemClassID=104140	multisell_id_list={1991}	multisell_name={[Таинственные Золотые Монеты]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=104969	multisell_id_list={1993}	multisell_name={[Запечатанные Краски Ур. 15]}	unk={114}	itemMultisell_end
 itemMultisell_begin	itemClassID=104970	multisell_id_list={1994}	multisell_name={[Запечатанные Краски Ур. 20]}	unk={114}	itemMultisell_end
 itemMultisell_begin	itemClassID=104971	multisell_id_list={1995}	multisell_name={[Запечатанные Краски Ур. 30]}	unk={114}	itemMultisell_end

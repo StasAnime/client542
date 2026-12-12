@@ -126,7 +126,7 @@ teleport_list_begin	huntingzone_id=515	town_id=514	priority=6	price={{57;200}}	u
 teleport_list_begin	huntingzone_id=516	town_id=514	priority=6	price={{57;200}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
 teleport_list_begin	huntingzone_id=69	town_id=70	priority=255	price={{57;200}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
 teleport_list_begin	huntingzone_id=517	town_id=75	priority=255	price={{57;200}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
-teleport_list_begin	huntingzone_id=144	town_id=140	priority=255	price={{57;200}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
+teleport_list_begin	huntingzone_id=144	town_id=140	priority=7	price={{57;200}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
 teleport_list_begin	huntingzone_id=518	town_id=25	priority=255	price={{57;15000}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
 teleport_list_begin	huntingzone_id=519	town_id=25	priority=255	price={{57;15000}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end
 teleport_list_begin	huntingzone_id=520	town_id=25	priority=255	price={{57;15000}}	unk1=0	unk2=0	unk3=0	unk4=0	unk5=0	unk6=0	unk7=0	teleport_list_end

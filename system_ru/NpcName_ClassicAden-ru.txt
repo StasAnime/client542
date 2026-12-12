@@ -7718,13 +7718,13 @@ npc_begin	id=34474	name=[Вранов Коготь]	nick=[Наблюдатель
 npc_begin	id=34475	name=[Сминоу]	nick=[Исследователь Снежных Земель]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34476	name=[Кен]	nick=[Исследователь Пустоши]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34477	name=[Маленькая Новогодняя Елка]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34478	name=[Средняя Новогодняя Елка]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34479	name=[Большая Новогодняя Елка]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34478	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34479	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34480	name=[Дед Мороз]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34481	name=[Сани]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34482	name=[Маленькая Подарочная Коробка]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34483	name=[Средняя Подарочная Коробка]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34484	name=[Большая Подарочная Коробка]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34482	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34483	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34484	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34485	name=[Малыш Рудольф]	nick=[Подготовивший Подарок]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34486	name=[Малыш Рудольф]	nick=[Подготовивший Особый Подарок]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34487	name=[Минон]	nick=[Вестник Синего Дракона]	nickcolor=9CE8A9FF	npc_end
@@ -9760,7 +9760,7 @@ npc_begin	id=16023	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16024	name=[Заиндевевшая Завядшая Тыква]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16025	name=[Заиндевевшая Превосходная Тыква]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16026	name=[Заиндевевшая Огромная Превосходная Тыква]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=16027	name=[Гигантская Новогодняя Елка]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=16027	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16028	name=[Страж Бездны]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16029	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16030	name=[Перемещающий Портал]	nick=[Одиночный]	nickcolor=9CE8A9FF	npc_end
@@ -9963,3 +9963,27 @@ npc_begin	id=34696	name=[Член Гильдии Исследователей]	n
 npc_begin	id=34706	name=[Брон]	nick=[Исследователь Угольного Рудника]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34709	name=[Гарбак]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34710	name=[Слут]	nick=[Маг Башни Слоновой Кости]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39000	name=[Дед Мороз]	nick=[Хозяин Праздника]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39001	name=[Бубенчик]	nick=[Конюх Деда Мороза]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39002	name=[Снегурочка]	nick=[Внучка Деда Мороза]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39003	name=[Ольвен]	nick=[Звездочет]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39004	name=[Мирра]	nick=[Летописица]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39005	name=[Сугроб]	nick=[Снеговик-гонец]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39006	name=[Тэа]	nick=[Хозяйка Источников]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39007	name=[Пыхтун]	nick=[Красный Снеговик]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39008	name=[Бронзобород]	nick=[Мастер Колоколов]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39009	name=[Гримбольд]	nick=[Кузнец]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39010	name=[Хильда]	nick=[Старейшина]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39011	name=[Великий Снеговик]	nick=[Привратник]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39012	name=[Рудольф-младший]	nick=[Брат Рудольфа]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39013	name=[Рудольф]	nick=[Олень Деда Мороза]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39014	name=[Владыка Стужи]	nick=[Хранитель Первого Снега]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39015	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39017	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39018	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39019	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39020	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39021	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39022	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39024	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39025	name=[Ледяной Кристалл]	nick=[Разбейте, чтобы снять панцирь]	nickcolor=9CE8A9FF	npc_end

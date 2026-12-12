@@ -7718,13 +7718,13 @@ npc_begin	id=34474	name=[Raven Claw]	nick=[Observer]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34475	name=[Sminow]	nick=[Snow Lands' Researcher]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34476	name=[Ken]	nick=[Wasteland's Researcher]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34477	name=[Small Christmas Tree]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34478	name=[Average Christmas Tree]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34479	name=[Large Christmas Tree]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34478	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34479	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34480	name=[Santa Claus]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34481	name=[Sled]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34482	name=[Small Gift Box]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34483	name=[Common Gift Box]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=34484	name=[Large Gift Box]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34482	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34483	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=34484	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34485	name=[Baby Rudolph]	nick=[With Gifts]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34486	name=[Baby Rudolph]	nick=[With Special Gifts]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34487	name=[Minon]	nick=[Blue Dragon's Forerunner]	nickcolor=9CE8A9FF	npc_end
@@ -9760,7 +9760,7 @@ npc_begin	id=16023	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16024	name=[Withered Frost-covered Pumpkin]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16025	name=[Excellent Frost-covered Pumpkin]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16026	name=[Excellent Huge Frost-covered Pumpkin]	nick=[]	nickcolor=9CE8A9FF	npc_end
-npc_begin	id=16027	name=[Huge Christmas Tree]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=16027	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16028	name=[Abyss Guardian]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16029	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=16030	name=[Teleporting Portal]	nick=[Solo]	nickcolor=9CE8A9FF	npc_end
@@ -9963,3 +9963,27 @@ npc_begin	id=34696	name=[Explorer]	nick=[Ruins' Guide]	nickcolor=9CE8A9FF	npc_en
 npc_begin	id=34706	name=[Bronn]	nick=[Coal Mines' Researcher]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34709	name=[Garbak]	nick=[]	nickcolor=9CE8A9FF	npc_end
 npc_begin	id=34710	name=[Sloot]	nick=[Ivory Tower Wizard]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39000	name=[Santa Claus]	nick=[Master of the Holidays]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39001	name=[Jingle]	nick=[Santa's Stable Elf]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39002	name=[Snow Maiden]	nick=[Santa's Granddaughter]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39003	name=[Olwen]	nick=[Stargazer]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39004	name=[Myrra]	nick=[Chronicler]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39005	name=[Drift]	nick=[Snow Courier]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39006	name=[Thea]	nick=[Springkeeper]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39007	name=[Puffer]	nick=[Red Snowman]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39008	name=[Bronzebeard]	nick=[Bell Master]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39009	name=[Grimbold]	nick=[Smith]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39010	name=[Hilda]	nick=[Elder]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39011	name=[Great Snowman]	nick=[Gatekeeper]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39012	name=[Little Rudolph]	nick=[Rudolph's Brother]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39013	name=[Rudolph]	nick=[Santa's Reindeer]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39014	name=[Frost Lord]	nick=[Keeper of the First Snow]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39015	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39017	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39018	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39019	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39020	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39021	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39022	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39024	name=[]	nick=[]	nickcolor=9CE8A9FF	npc_end
+npc_begin	id=39025	name=[Ice Crystal]	nick=[Break it to remove the shell]	nickcolor=9CE8A9FF	npc_end

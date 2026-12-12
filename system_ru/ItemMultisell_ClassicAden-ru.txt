@@ -67,7 +67,7 @@ itemMultisell_begin	itemClassID=98514	multisell_id_list={1246}	multisell_name={[
 itemMultisell_begin	itemClassID=98521	multisell_id_list={1247}	multisell_name={[Магическое Оружие Ранга A]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=98522	multisell_id_list={1248}	multisell_name={[Магическое Оружие Ранга B]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=98523	multisell_id_list={1249}	multisell_name={[Магическое Оружие Ранга C]}	unk={}	itemMultisell_end
-itemMultisell_begin	itemClassID=98534	multisell_id_list={1250}	multisell_name={[Магическое Оружие Ранга D]}	unk={}	itemMultisell_end
+itemMultisell_begin	itemClassID=98534	multisell_id_list={1250}	multisell_name={[Оружие Ранга D]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=98555	multisell_id_list={1252}	multisell_name={[Редкие Аксессуары +2]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=98556	multisell_id_list={1253}	multisell_name={[Куклы Ур. 2]}	unk={}	itemMultisell_end
 itemMultisell_begin	itemClassID=97662	multisell_id_list={1254}	multisell_name={[Оружие Босса]}	unk={}	itemMultisell_end

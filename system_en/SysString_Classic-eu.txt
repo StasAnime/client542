@@ -3278,7 +3278,7 @@ string_begin	stringID=3364	string=[Add Soul Crystal]	string_end
 string_begin	stringID=3365	string=[GFX debug]	string_end
 string_begin	stringID=3366	string=[Strength (STR)\nAffects P. Atk.]	string_end
 string_begin	stringID=3367	string=[Intelligence (INT)\nAffects M. Atk.]	string_end
-string_begin	stringID=3368	string=[Dexterity (DEX)\nAffects Atk. Spd. and Basic Critical Rate.]	string_end
+string_begin	stringID=3368	string=[Dexterity (DEX)\nAffects Atk. Spd., Basic Critical Rate and P. Skill Critical Rate.]	string_end
 string_begin	stringID=3369	string=[<WIT>\nAffects Casting Spd., M. Skill Critical Rate, and M. Damage Resistance.]	string_end
 string_begin	stringID=3370	string=[Constitution (CON)\nAffects Max HP/ CP, HP/ CP Recovery Rate, weight limit, breath gauge, and Shield Defense Rate.]	string_end
 string_begin	stringID=3371	string=[Mental (MEN)\nAffects M. Def., Max MP, MP Recovery Rate, and Casting Interruption Rate.]	string_end
@@ -3286,7 +3286,7 @@ string_begin	stringID=3372	string=[Luck (LUC)\nAffects the success rates of ench
 string_begin	stringID=3373	string=[Charisma (CHA)\nAffects P. Atk., P. Def., Atk. Spd., M. Atk., M. Def., Casting Spd., and Max HP/MP/CP.]	string_end
 string_begin	stringID=3374	string=[Strength (STR)<br>Affects P. Atk.]	string_end
 string_begin	stringID=3375	string=[Intelligence (INT)<br>Affects M. Atk.]	string_end
-string_begin	stringID=3376	string=[Dexterity (DEX)<br>Affects Atk. Spd. and Basic Critical Rate.]	string_end
+string_begin	stringID=3376	string=[Dexterity (DEX)<br>Affects Atk. Spd., Basic Critical Rate and P. Skill Critical Rate.]	string_end
 string_begin	stringID=3377	string=[<WIT><br>Affects Casting Spd., M. Skill Critical Rate, and M. Damage Resistance.]	string_end
 string_begin	stringID=3378	string=[Constitution (CON)<br>Affects Max HP/ CP, HP/ CP Recovery Rate, weight limit, breath gauge, and Shield Defense Rate.]	string_end
 string_begin	stringID=3379	string=[Mental (MEN)<br>Affects M. Def., Max MP, MP Recovery Rate, and Casting Interruption Rate.]	string_end
@@ -6881,12 +6881,12 @@ string_begin	stringID=14752	string=[<font color="FFDD66"><Casting Spd.></font>\n
 string_begin	stringID=14753	string=[<font color="FFDD66"><Critical for basic attacks></font>\nAffects critical rate of basic attacks. Max success rate: 50%.\nMax value by default: 500]	string_end
 string_begin	stringID=14754	string=[<font color="FFDD66"><P. Skill Critical></font>\nAffects critical rate of P. skills.]	string_end
 string_begin	stringID=14755	string=[<font color="FFDD66"><M. Skill Critical></font>\nAffects critical rate of M. skills.]	string_end
-string_begin	stringID=14756	string=[<font color="FFDD66"><STR></font>\nAffects P. Atk. and P. Skill Critical Rate.\nMax value by default: 200]	string_end
-string_begin	stringID=14757	string=[<font color="FFDD66"><DEX></font>\nAffects Atk. Spd., P. Accuracy, P. Evasion and Critical Rate for basic attacks.\nMax value by default: 200]	string_end
+string_begin	stringID=14756	string=[<font color="FFDD66"><STR></font>\nAffects P. Atk.\nMax value by default: 200]	string_end
+string_begin	stringID=14757	string=[<font color="FFDD66"><DEX></font>\nAffects Atk. Spd., P. Accuracy, P. Evasion and Critical Rate for basic attacks and P. skills.\nMax value by default: 200]	string_end
 string_begin	stringID=14758	string=[<font color="FFDD66"><CON></font>\nAffects Max HP/ CP, HP/ CP recovery rate, weight limit, breath gauge and Shield Defense Rate.\nMax value by default: 200]	string_end
 string_begin	stringID=14759	string=[<font color="FFDD66"><INT></font>\nAffects M. Atk.\nMax value by default: 200]	string_end
 string_begin	stringID=14760	string=[<font color="FFDD66"><WIT></font>\nAffects Casting Spd., M. Accuracy, M. Evasion and M. Skill Critical Rate.\nMax value by default: 200]	string_end
-string_begin	stringID=14761	string=[<font color="FFDD66"><MEN></font>\nAffects P. Atk. and P. Skill Critical Rate.\nMax value by default: 200]	string_end
+string_begin	stringID=14761	string=[<font color="FFDD66"><MEN></font>\nAffects M. Def., Max MP, MP Recovery Rate, and Casting Interruption Rate.\nMax value by default: 200]	string_end
 string_begin	stringID=14762	string=[<font color="FFDD66"><LUC></font>\nAffects enchant success rate (excluding L-grade equipment), gives additional bonuses for the Spoil/ Plunder skills. Affects a death blow defense trigger rate.\nMax value by default: 200]	string_end
 string_begin	stringID=14763	string=[<font color="FFDD66"><CHA></font>\nAffects P. Atk., M. Atk., P. Def., M. Def., Atk. Spd., Casting Spd. and Max HP/ MP/ CP.\nMax value by default: 200]	string_end
 string_begin	stringID=14764	string=[<font color="FFDD66"><Speed></font>\nAffects movement speed.\nMax value by default: 300]	string_end

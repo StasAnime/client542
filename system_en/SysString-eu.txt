@@ -6771,8 +6771,8 @@ string_begin	stringID=14752	string=[<font color="FFDD66"><Casting Spd.></font>\n
 string_begin	stringID=14753	string=[<font color="FFDD66"><Critical Rate for basic attacks></font>\nAffects a basic attack's Critical Rate.]	string_end
 string_begin	stringID=14754	string=[<font color="FFDD66"><P. Skill Critical></font>\nAffects critical rate of P. skills.]	string_end
 string_begin	stringID=14755	string=[<font color="FFDD66"><M. Skill Critical></font>\nAffects critical rate of M. skills.]	string_end
-string_begin	stringID=14756	string=[<font color="FFDD66"><STR></font>\nAffects P. Atk. and P. Skill Critical Rate.\n\nMax value: 200\nMax bonus: 162.3%]	string_end
-string_begin	stringID=14757	string=[<font color="FFDD66"><DEX></font>\nAffects Atk. Spd., P. Accuracy, P. Evasion, and Critical Rate for basic attacks.\n\nMax value: 200\nMax bonus: 125.5%]	string_end
+string_begin	stringID=14756	string=[<font color="FFDD66"><STR></font>\nAffects P. Atk.\n\nMax value: 200\nMax bonus: 162.3%]	string_end
+string_begin	stringID=14757	string=[<font color="FFDD66"><DEX></font>\nAffects Atk. Spd., P. Accuracy, P. Evasion, and Critical Rate for basic attacks and P. skills.\n\nMax value: 200\nMax bonus: 125.5%]	string_end
 string_begin	stringID=14758	string=[<font color="FFDD66"><CON></font>\nAffects Max HP/ CP, HP/ CP Recovery Rate, weight limit, breath gauge, and Shield Defense Rate.\n\nMax value: 200\nMax bonus: 251.2%]	string_end
 string_begin	stringID=14759	string=[<font color="FFDD66"><INT></font>\nAffects M. Atk.\n\nMax value: 200\nMax bonus: 503.2%]	string_end
 string_begin	stringID=14760	string=[<font color="FFDD66"><WIT></font>\nAffects Casting Spd., M. Accuracy, M. Evasion, and M. Skill Critical Rate.\n\nMax value: 200\nMax bonus: 173.8%]	string_end

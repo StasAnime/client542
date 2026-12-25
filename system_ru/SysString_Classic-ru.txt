@@ -3313,7 +3313,7 @@ string_begin	stringID=3364	string=[Поместите Кристалл Души 
 string_begin	stringID=3365	string=[GFX debug]	string_end
 string_begin	stringID=3366	string=[Сила (СИЛ)\nВлияет на Физ. Атк.]	string_end
 string_begin	stringID=3367	string=[Интеллект (ИНТ)\nВлияет на Маг. Атк.]	string_end
-string_begin	stringID=3368	string=[Ловкость (ЛВК)\nВлияет на Скор. Атк. и шанс обычной Крит. Атк.]	string_end
+string_begin	stringID=3368	string=[Ловкость (ЛВК)\nВлияет на Скор. Атк., шанс обычной Крит. Атк. и Крит. Атк. физ. умений.]	string_end
 string_begin	stringID=3369	string=[Мудрость (МДР)\nВлияет на Скор. Маг., шанс Крит. Атк. маг. умений и сопротивление маг. урону.]	string_end
 string_begin	stringID=3370	string=[Выносливость (ВЫН)\nВлияет на Макс. HP/ CP и скорость восстановления HP/ CP, лимит веса, объем легких, шанс блока щитом.]	string_end
 string_begin	stringID=3371	string=[Духовность (ДУХ)\nВлияет на Маг. Защ., Макс. MP и скорость восстановления MP, шанс отмены магии.]	string_end
@@ -3321,7 +3321,7 @@ string_begin	stringID=3372	string=[Удача (УДЧ)\nВлияет на шан
 string_begin	stringID=3373	string=[Харизма (ХАР)\nВлияет на Физ. Атк., Физ. Маг., Скор. Атк. Маг. Атк., Маг. Защ., Скор. Маг, Макс. HP / MP / CP и скорость восстановления HP / MP / CP.]	string_end
 string_begin	stringID=3374	string=[Сила (СИЛ)<br>Влияет на Физ. Атк.]	string_end
 string_begin	stringID=3375	string=[Интеллект (ИНТ)<br>Влияет на Маг. Атк.]	string_end
-string_begin	stringID=3376	string=[Ловкость (ЛВК)<br>Влияет на Скор. Атк. и шанс обычной Крит. Атк.]	string_end
+string_begin	stringID=3376	string=[Ловкость (ЛВК)<br>Влияет на Скор. Атк., шанс обычной Крит. Атк. и Крит. Атк. физ. умений.]	string_end
 string_begin	stringID=3377	string=[Мудрость (МДР)<br>Влияет на Скор. Маг., шанс Крит. Атк. маг. умений и сопротивление маг. урону.]	string_end
 string_begin	stringID=3378	string=[Выносливость (ВЫН)<br>Влияет на Макс. HP / CP и скорость восстановления HP / CP, лимит веса, объем легких, Шанс блока щитом.]	string_end
 string_begin	stringID=3379	string=[Духовность (ДУХ)<br>Влияет на Маг. Защ., Макс. MP и скорость восстановления MP, шанс отмены магии.]	string_end
@@ -6916,12 +6916,12 @@ string_begin	stringID=14752	string=[<font color="FFDD66"><Скор. Маг.></fo
 string_begin	stringID=14753	string=[<font color="FFDD66"><Крит. Атк. для обычных атак></font>\nВлияет на шанс Крит. Атк. при обычной атаке. Максимальный шанс составляет 50%.\nМаксимальное значение по умолчанию: 500]	string_end
 string_begin	stringID=14754	string=[<font color="FFDD66"><Крит. Атк. физ. умений></font>\nВлияет на шанс Крит. Атк. при атаке физическим умением.]	string_end
 string_begin	stringID=14755	string=[<font color="FFDD66"><Крит. Атк. маг. умений></font>\nВлияет на шанс Крит. Атк. при атаке магическим умением.]	string_end
-string_begin	stringID=14756	string=[<font color="FFDD66"><СИЛ></font>\nВлияет на Физ. Атк. и шанс Крит. Атк. физ. умений.\nМаксимальное значение по умолчанию: 200]	string_end
-string_begin	stringID=14757	string=[<font color="FFDD66"><ЛВК></font>\nВлияет на Скор. Атк., Физ. Точность, Физ. Уклонение и шанс Крит. Атк. для обычных атак.\nМаксимальное значение по умолчанию: 200]	string_end
+string_begin	stringID=14756	string=[<font color="FFDD66"><СИЛ></font>\nВлияет на Физ. Атк.\nМаксимальное значение по умолчанию: 200]	string_end
+string_begin	stringID=14757	string=[<font color="FFDD66"><ЛВК></font>\nВлияет на Скор. Атк., Физ. Точность, Физ. Уклонение и шанс Крит. Атк. для обычных атак и физ. умений.\nМаксимальное значение по умолчанию: 200]	string_end
 string_begin	stringID=14758	string=[<font color="FFDD66"><ВЫН></font>\nВлияет на Макс. HP/CP, скорость восстановления HP/CP, лимит веса, объем легких, шанс блока щитом.\nМаксимальное значение по умолчанию: 200]	string_end
 string_begin	stringID=14759	string=[<font color="FFDD66"><ИНТ></font>\nВлияет на Маг. Атк.\nМаксимальное значение по умолчанию: 200]	string_end
 string_begin	stringID=14760	string=[<font color="FFDD66"><МДР></font>\nВлияет на Скор. Маг., Маг. Точность, Маг. Уклонение и шанс Крит. Атк. маг. умений\nМаксимальное значение по умолчанию: 200]	string_end
-string_begin	stringID=14761	string=[<font color="FFDD66"><ДУХ></font>\nВлияет на Физ. Атк. и шанс Крит. Атк. физ. умений.\nМаксимальное значение по умолчанию: 200]	string_end
+string_begin	stringID=14761	string=[<font color="FFDD66"><ДУХ></font>\nВлияет на Маг. Защ., Макс. MP и скорость восстановления MP, шанс отмены магии.\nМаксимальное значение по умолчанию: 200]	string_end
 string_begin	stringID=14762	string=[<font color="FFDD66"><УДЧ></font>\nВлияет на шанс успеха при модификации (кроме ранга L). Дает бонусы к умениям Оценка и Обман. Влияет на шанс успешной защиты от смертельного урона.\nМаксимальное значение по умолчанию: 200]	string_end
 string_begin	stringID=14763	string=[<font color="FFDD66"><ХАР></font>\nВлияет на Физ. Атк., Маг. Атк., Физ. Защ., Маг. Защ., Скор. Атк., Скор. Маг. и Макс. HP/MP/CP.\nМаксимальное значение по умолчанию: 200]	string_end
 string_begin	stringID=14764	string=[<font color="FFDD66"><Скорость></font>\nВлияет на скорость персонажа.\nМаксимальное значение по умолчанию: 300]	string_end
